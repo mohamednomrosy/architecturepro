@@ -3,6 +3,10 @@
     {
       "source": "/",
       "destination": "/architecture/dar_al_khibra_showcase_website.html"
+    },
+    {
+      "source": "/dashboard",
+      "destination": "/architecture/dar_al_khibra_studio_dashboard.html"
     }
   ]
 }
