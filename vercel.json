@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/architecture/dar_al_khibra_showcase_website.html"
+    }
+  ]
+}
