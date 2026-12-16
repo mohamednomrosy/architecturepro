@@ -2,11 +2,11 @@
   "rewrites": [
     {
       "source": "/",
-      "destination": "/dar_al_khibra_showcase_website.html"
+      "destination": "/home.html"
     },
     {
       "source": "/dashboard",
-      "destination": "/dar_al_khibra_studio_dashboard.html"
+      "destination": "/dashboard.html"
     }
   ]
 }
